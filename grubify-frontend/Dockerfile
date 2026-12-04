@@ -13,7 +13,7 @@ COPY . .
 RUN npm run build
 
 # Production stage
-FROM nginx:alpine
+FROM nginx:1.31.9-alpine
 
 # Install envsubst for environment variable substitution
 RUN apk add --no-cache gettext
